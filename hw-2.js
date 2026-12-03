@@ -9,12 +9,14 @@ if (enteredPassword === password) {
 }
 
 // Задание 2
-const c = 2;
+const valuesToCheck = [0, 10, -3, 2];
 
-if (c > 0 && c < 10) {
-  console.log("Верно");
-} else {
-  console.log("Неверно");
+for (const c of valuesToCheck) {
+  if (c > 0 && c < 10) {
+    console.log("Верно");
+  } else {
+    console.log("Неверно");
+  }
 }
 
 // Задание 3
@@ -35,7 +37,7 @@ alert(Number(a) + Number(b));
 // Задание 5
 const monthNumber = 12;
 
-if (monthNumber < 1 || monthNumber > 12) {
+if (!Number.isInteger(monthNumber) || monthNumber < 1 || monthNumber > 12) {
   console.log("Некорректный номер месяца");
 } else {
   switch (monthNumber) {
