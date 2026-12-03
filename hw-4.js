@@ -84,3 +84,19 @@ const circle2 = {
     return 2 * Math.PI * this.radius;
   },
 };
+
+// Примеры запуска заданий
+console.log(getMinimum(8, 4));
+console.log(getMinimum(6, 6));
+console.log(getParityMessage(4));
+console.log(getParityMessage(3));
+logSquare(5);
+console.log(getSquare(5));
+alert(correctAge());
+console.log(multiplyNumbers(4, 3));
+console.log(multiplyNumbers("текст", 3));
+console.log(getCubeFromPrompt());
+console.log(circle1.getArea());
+console.log(circle1.getPerimeter());
+console.log(circle2.getArea());
+console.log(circle2.getPerimeter());
