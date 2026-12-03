@@ -515,3 +515,126 @@ p {
     padding: 20px;
   }
 }
+
+.game-marquee {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .hero__inner {
+    min-height: 700px;
+    padding: 147px 0 163px;
+  }
+
+  .hero__title {
+    width: 262px;
+    margin-inline: auto;
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .hero__description {
+    max-width: 296px;
+    margin: 24px auto 0;
+  }
+
+  .hero__link {
+    margin-top: 36px;
+  }
+
+  .hero .game-marquee {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: flex;
+    height: 50px;
+    align-items: center;
+    overflow: hidden;
+    padding-inline: 16px;
+    background: rgb(188 236 48 / 82%);
+    backdrop-filter: blur(13px);
+    color: var(--color-dark);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .game-marquee__items {
+    display: flex;
+    min-width: max-content;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .game-marquee__star {
+    font-size: 16px;
+  }
+
+  .mini-games {
+    padding: 48px 0 56px;
+  }
+
+  .mini-games__list {
+    margin-top: 48px;
+  }
+
+  .mini-game {
+    min-height: 0;
+    align-items: stretch;
+    background-color: var(--color-white);
+    box-shadow: 0 11.444px 19.17px rgb(0 0 0 / 13%);
+  }
+
+  .mini-game::before {
+    display: block;
+    flex: 0 0 284.93px;
+    width: 100%;
+    background-image: inherit;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    content: "";
+  }
+
+  .mini-game {
+    flex-direction: column;
+  }
+
+  .mini-game__content {
+    min-height: 0;
+    padding: 29px 29px 33px;
+  }
+
+  .mini-game__title {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .mini-game__description {
+    margin-top: 16px;
+    line-height: 1.4;
+  }
+
+  .mini-game__button {
+    width: 100%;
+    min-height: 52px;
+    margin-top: 32px;
+    padding: 14px 28px;
+    transition: none;
+  }
+
+  .mini-game__button:hover,
+  .mini-game__button:focus-visible {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+  }
+
+  .footer {
+    min-height: 100px;
+    background-color: #bded35;
+    font-weight: 600;
+  }
+}
