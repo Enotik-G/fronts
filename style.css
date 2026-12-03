@@ -457,3 +457,61 @@ p {
   .mini-game { min-height: 380px; }
   .mini-game__title { font-size: 24px; }
 }
+
+@media (max-width: 640px) {
+  .about-games {
+    display: none;
+  }
+
+  .mini-games {
+    padding-block: 48px 56px;
+  }
+
+  .mini-games__inner {
+    width: calc(100% - 32px);
+  }
+
+  .mini-games__title {
+    font-size: 40px;
+    line-height: 1.2;
+  }
+
+  .mini-games__list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .mini-game {
+    min-height: 420px;
+    border-radius: 30px;
+    background-position: center top;
+    background-size: 100% auto;
+  }
+
+  .mini-game__content {
+    min-height: 210px;
+    padding: 24px;
+    border-radius: 30px;
+  }
+
+  .mini-game__title {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .footer {
+    min-height: 100px;
+    padding: 24px 16px;
+  }
+}
+
+@media (max-width: 375px) {
+  .mini-game {
+    min-height: 390px;
+  }
+
+  .mini-game__content {
+    padding: 20px;
+  }
+}
