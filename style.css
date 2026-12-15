@@ -163,8 +163,10 @@ p {
   color: #271a58;
 }
 
-.game-card:hover {
-  transform: scale(1.075);
+@media (hover: hover) and (pointer: fine) {
+  .game-card:hover {
+    transform: scale(1.075);
+  }
 }
 
 .game-card:focus-visible {
@@ -198,6 +200,145 @@ p {
   line-height: 39px;
 }
 
+@media (max-width: 1263px) {
+  body {
+    min-width: 0;
+  }
+
+  .hero__inner,
+  .about-games__inner {
+    width: calc(100% - 64px);
+  }
+
+  .hero::before {
+    inset: 0;
+    width: auto;
+    transform: none;
+    background:
+      url("images/hero-star.svg") no-repeat right -220px top -75px / 420px auto,
+      url("images/hero-star-left.svg") no-repeat left 54px top 46px / 37px auto,
+      url("images/hero-star-left-outline.svg") no-repeat left 100px top 30px / 24px auto,
+      url("images/hero-star-right.svg") no-repeat right 85px bottom 42px / 22px auto,
+      url("images/hero-star-right-outline.svg") no-repeat right 32px bottom 24px / 48px auto;
+  }
+
+  .hero__inner {
+    padding-block: 144px 112px;
+  }
+
+  .hero__title,
+  .about-games__title {
+    font-size: 48px;
+    line-height: 1.15;
+  }
+
+  .hero__description,
+  .about-games__description {
+    font-size: 20px;
+    line-height: 1.5;
+  }
+
+  .hero__title br,
+  .hero__description br,
+  .about-games__description br,
+  .game-card__title br {
+    display: none;
+  }
+
+  .about-games {
+    padding-block: 72px 48px;
+  }
+
+  .about-games__list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    align-items: stretch;
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .about-games__item--second-row {
+    align-self: stretch;
+  }
+
+  .game-card {
+    height: 100%;
+  }
+
+  .game-card__cover {
+    width: 100%;
+    height: auto;
+  }
+
+  .game-card__body {
+    padding: 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero__inner,
+  .about-games__inner {
+    width: calc(100% - 32px);
+  }
+
+  .hero::before {
+    background-size: 260px auto, 33px auto, 21px auto, 18px auto, 40px auto;
+    background-position:
+      right -145px top -64px,
+      left 38px top 98px,
+      left 87px top 63px,
+      right 86px bottom 58px,
+      right 29px bottom 28px;
+  }
+
+  .hero__inner {
+    padding-block: 148px 128px;
+    text-align: center;
+  }
+
+  .hero__title,
+  .about-games__title {
+    font-size: clamp(32px, 10.67vw, 40px);
+    line-height: 1.2;
+  }
+
+  .hero__description,
+  .about-games__description {
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .hero__link {
+    width: min(100%, 285px);
+    min-height: 55px;
+    margin: 36px auto 0;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .about-games {
+    padding-block: 48px;
+  }
+
+  .about-games::before {
+    background-image: none;
+  }
+
+  .about-games__list {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 32px;
+  }
+
+  .game-card:hover {
+    transform: none;
+  }
+
+  .game-card__title {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -206,5 +347,9 @@ p {
   .hero__link,
   .game-card {
     transition: none;
+  }
+
+  .game-card:hover {
+    transform: none;
   }
 }
