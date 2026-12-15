@@ -33,7 +33,7 @@
 
         <ol class="about-games__list">
           <li class="about-games__item" id="guess-number">
-            <a class="game-card" href="#guess-number">
+            <a class="game-card" href="#game-guess-number">
               <img class="game-card__cover" src="images/guess-number.png" width="378" height="314" alt="">
               <div class="game-card__body">
                 <p class="game-card__number">Игра № 1</p>
@@ -42,7 +42,7 @@
             </a>
           </li>
           <li class="about-games__item" id="arithmetic">
-            <a class="game-card" href="#arithmetic">
+            <a class="game-card" href="#game-arithmetic">
               <img class="game-card__cover" src="images/arithmetic.png" width="378" height="314" alt="">
               <div class="game-card__body">
                 <p class="game-card__number">Игра № 2</p>
@@ -51,7 +51,7 @@
             </a>
           </li>
           <li class="about-games__item" id="reverse-text">
-            <a class="game-card" href="#reverse-text">
+            <a class="game-card" href="#game-reverse-text">
               <img class="game-card__cover" src="images/reverse-text.png" width="378" height="314" alt="">
               <div class="game-card__body">
                 <p class="game-card__number">Игра № 3</p>
@@ -60,7 +60,7 @@
             </a>
           </li>
           <li class="about-games__item about-games__item--second-row" id="rock-paper-scissors">
-            <a class="game-card game-card--rock-paper-scissors" href="#rock-paper-scissors">
+            <a class="game-card game-card--rock-paper-scissors" href="#game-rock-paper-scissors">
               <img class="game-card__cover" src="images/rock-paper-scissors.png" width="378" height="314" alt="">
               <div class="game-card__body">
                 <p class="game-card__number">Игра № 4</p>
@@ -69,7 +69,7 @@
             </a>
           </li>
           <li class="about-games__item about-games__item--second-row" id="quiz">
-            <a class="game-card" href="#quiz">
+            <a class="game-card" href="#game-quiz">
               <img class="game-card__cover" src="images/quiz.png" width="378" height="314" alt="">
               <div class="game-card__body">
                 <p class="game-card__number">Игра № 5</p>
@@ -78,7 +78,7 @@
             </a>
           </li>
           <li class="about-games__item about-games__item--second-row" id="random-colors">
-            <a class="game-card" href="#random-colors">
+            <a class="game-card" href="#game-random-colors">
               <img class="game-card__cover" src="images/random-colors.png" width="378" height="314" alt="">
               <div class="game-card__body">
                 <p class="game-card__number">Игра № 6</p>
@@ -89,6 +89,66 @@
         </ol>
       </div>
     </section>
+
+    <section class="mini-games" id="mini-games" aria-labelledby="mini-games-title">
+      <div class="mini-games__inner">
+        <h2 class="mini-games__title" id="mini-games-title">Мини-игры</h2>
+
+        <div class="mini-games__list">
+          <article class="mini-game mini-game--guess-number" id="game-guess-number">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Угадай число</h3>
+              <p class="mini-game__description">Попробуй угадать число, которое загадал компьютер.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+          </article>
+
+          <article class="mini-game mini-game--arithmetic" id="game-arithmetic">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Простая арифметика</h3>
+              <p class="mini-game__description">Реши несколько простых арифметических задач.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+          </article>
+
+          <article class="mini-game mini-game--reverse-text" id="game-reverse-text">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Переверни текст</h3>
+              <p class="mini-game__description">Введи текст, а компьютер перевернёт его.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+          </article>
+
+          <article class="mini-game mini-game--rock-paper-scissors" id="game-rock-paper-scissors">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Камень, ножницы, бумага</h3>
+              <p class="mini-game__description">Сыграй с компьютером в знакомую игру.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+          </article>
+
+          <article class="mini-game mini-game--quiz" id="game-quiz">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Простая викторина</h3>
+              <p class="mini-game__description">Ответь на вопросы и проверь свои знания.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+          </article>
+
+          <article class="mini-game mini-game--random-colors" id="game-random-colors">
+            <div class="mini-game__content">
+              <h3 class="mini-game__title">Генератор случайных цветов</h3>
+              <p class="mini-game__description">Сгенерируй случайный цвет и его код.</p>
+              <button class="mini-game__button" type="button">Играть!</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <p class="footer__copyright">Все права защищены</p>
+  </footer>
 </body>
 </html>

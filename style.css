@@ -353,3 +353,107 @@ p {
     transform: none;
   }
 }
+
+.mini-games {
+  padding-block: 94px 100px;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+}
+
+.mini-games__inner {
+  width: var(--content-width);
+  margin-inline: auto;
+}
+
+.mini-games__title {
+  font-size: 64px;
+  line-height: 78px;
+}
+
+.mini-games__list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 72px;
+}
+
+.mini-game {
+  display: flex;
+  min-height: 460px;
+  align-items: flex-end;
+  overflow: hidden;
+  border-radius: 30px;
+  background-color: var(--color-white);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 100% auto;
+  color: var(--color-dark);
+  scroll-margin-top: 24px;
+}
+
+.mini-game--guess-number { background-image: url("images/guess-number.png"); }
+.mini-game--arithmetic { background-image: url("images/arithmetic.png"); }
+.mini-game--reverse-text { background-image: url("images/reverse-text.png"); }
+.mini-game--rock-paper-scissors { background-image: url("images/rock-paper-scissors.png"); }
+.mini-game--quiz { background-image: url("images/quiz.png"); }
+.mini-game--random-colors { background-image: url("images/random-colors.png"); }
+
+.mini-game__content {
+  width: 100%;
+  min-height: 225px;
+  padding: 28px 32px 32px;
+  border-radius: 30px;
+  background-color: var(--color-white);
+}
+
+.mini-game__title { font-size: 32px; line-height: 1.2; }
+.mini-game__description { max-width: 470px; margin-top: 16px; font-size: 16px; line-height: 1.5; }
+
+.mini-game__button {
+  min-width: 108px;
+  min-height: 48px;
+  margin-top: 24px;
+  padding: 10px 24px;
+  border: 1px solid var(--color-dark);
+  border-radius: 60px;
+  background-color: var(--color-dark);
+  color: var(--color-white);
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.mini-game__button:hover,
+.mini-game__button:focus-visible { background-color: var(--color-white); color: var(--color-dark); }
+.mini-game__button:focus-visible { outline: 2px solid var(--color-dark); outline-offset: 4px; }
+
+.footer {
+  display: flex;
+  min-height: 150px;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background-color: var(--color-hero);
+  color: var(--color-dark);
+  text-align: center;
+}
+
+.footer__copyright { font-size: 16px; line-height: 1.5; }
+
+@media (max-width: 1263px) {
+  .mini-games__inner { width: calc(100% - 64px); }
+  .mini-games__list { gap: 24px; margin-top: 40px; }
+  .mini-game { min-height: 400px; background-size: auto 230px; }
+  .mini-game__content { min-height: 220px; padding: 24px; }
+}
+
+@media (max-width: 640px) {
+  .mini-games { padding-block: 48px; }
+  .mini-games__inner { width: calc(100% - 32px); }
+  .mini-games__title { font-size: clamp(32px, 10.67vw, 40px); line-height: 1.2; }
+  .mini-games__list { grid-template-columns: minmax(0, 1fr); margin-top: 32px; }
+  .mini-game { min-height: 380px; }
+  .mini-game__title { font-size: 24px; }
+}
