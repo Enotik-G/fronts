@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Домашнее задание 8 — Работа с DOM</title>
+  <link rel="stylesheet" href="hw-8.css">
+  <script src="hw-8.js" defer></script>
+</head>
+<body>
+  <header>
+    <p>Домашнее задание 8</p>
+    <h1>Работа с DOM</h1>
+  </header>
+  <main>
+    <section>
+      <h2>1. Скрытие и показ</h2>
+      <h1 id="toggle-heading">Видимый заголовок</h1>
+      <button id="toggle-button" type="button" aria-controls="toggle-heading" aria-expanded="true">Скрыть</button>
+    </section>
+
+    <section>
+      <h2>2. Цвет текста</h2>
+      <p id="color-text">Этот текст станет синим.</p>
+      <button id="color-button" type="button">Изменить цвет</button>
+    </section>
+
+    <section>
+      <h2>3. Текст заголовка</h2>
+      <h1 id="greeting">Привет, Глеб!</h1>
+      <button id="greeting-button" type="button">Изменить текст</button>
+    </section>
+
+    <section id="change-descriptions">
+      <h2>4. Поиск по классу</h2>
+      <div>
+        <p class="description">Первое описание</p>
+        <p class="description">Второе описание</p>
+      </div>
+    </section>
+
+    <section id="change-paragraphs">
+      <h2>5. Выбор абзацев</h2>
+      <div>
+        <p class="description">Первый абзац</p>
+        <p class="note">Абзац с классом note</p>
+        <p class="description">Третий абзац</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>6. Добавление элемента</h2>
+      <p>Новый абзац появится в конце страницы.</p>
+      <button id="add-button" type="button">Добавить элемент</button>
+    </section>
+
+    <section id="remove-paragraphs">
+      <h2>7. Удаление элемента</h2>
+      <div>
+        <p class="description">Первый абзац для удаления</p>
+        <p class="note">Абзац с классом note</p>
+        <p class="description">Второй абзац для удаления</p>
+      </div>
+      <button id="remove-button" type="button">Удалить элемент</button>
+    </section>
+  </main>
+</body>
+</html>
