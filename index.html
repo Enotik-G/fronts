@@ -1,12 +1,10 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Сайт мини-игр</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&amp;display=swap">
+  <link rel="icon" href="images/hero-star-left.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -108,7 +106,7 @@
           <article class="mini-game" id="game-guess-number">
             <div class="mini-game__content">
               <h3 class="mini-game__title">Угадай число</h3>
-              <p class="mini-game__description">Попробуй угадать случайное число от 1 до 100.</p>
+              <p class="mini-game__description">Попробуй угадать случайное<br> число от 1 до 100.</p>
               <button class="mini-game__button" type="button">Играть!</button>
             </div>
             <div class="mini-game__cover">
@@ -130,7 +128,7 @@
           <article class="mini-game" id="game-reverse-text">
             <div class="mini-game__content">
               <h3 class="mini-game__title">Переверни текст</h3>
-              <p class="mini-game__description">Попробуй ввести текст, который будет перевернут.</p>
+              <p class="mini-game__description">Попробуй ввести текст, который<br> будет перевернут.</p>
               <button class="mini-game__button" type="button">Играть!</button>
             </div>
             <div class="mini-game__cover">
@@ -152,7 +150,7 @@
           <article class="mini-game" id="game-quiz">
             <div class="mini-game__content">
               <h3 class="mini-game__title">Простая викторина</h3>
-              <p class="mini-game__description">Ответь на вопросы и проверь свои знания.</p>
+              <p class="mini-game__description">Отвечай на вопросы викторины<br> с вариантами ответов.</p>
               <button class="mini-game__button" type="button">Играть!</button>
             </div>
             <div class="mini-game__cover">
@@ -162,8 +160,8 @@
 
           <article class="mini-game" id="game-random-colors">
             <div class="mini-game__content">
-              <h3 class="mini-game__title">Генератор случайных цветов</h3>
-              <p class="mini-game__description">Сгенерируй случайный цвет и его код.</p>
+              <h3 class="mini-game__title">Генератор<br> случайных<br> цветов</h3>
+              <p class="mini-game__description">Игра, в которой при клике на кнопку фон страницы меняется на случайный.</p>
               <button class="mini-game__button" type="button">Играть!</button>
             </div>
             <div class="mini-game__cover">
@@ -178,8 +176,10 @@
   <footer class="footer">
     <p class="footer__copyright">Все права защищены.</p>
   </footer>
-  <script src="quiz.js"></script>
+  <script src="marquee.js"></script>
+  <script src="colors.js"></script>
   <script src="hw-6-games.js"></script>
+  <script src="quiz.js"></script>
   <script src="hw-7-game.js"></script>
 </body>
 </html>

@@ -1,18 +1,18 @@
 const quiz = [
   {
-    question: "Какой цвет небо?",
+    question: "Какого цвета небо в ясный день?",
     options: ["1. Красный", "2. Синий", "3. Зеленый"],
     correctAnswer: 2,
   },
   {
     question: "Сколько дней в неделе?",
-    options: ["1. Шесть", "2. Семь", "3. Восемь"],
-    correctAnswer: 2,
+    options: ["1. Шесть", "2. Восемь", "3. Семь"],
+    correctAnswer: 3,
   },
   {
     question: "Сколько у человека пальцев на одной руке?",
-    options: ["1. Четыре", "2. Пять", "3. Шесть"],
-    correctAnswer: 2,
+    options: ["1. Пять", "2. Четыре", "3. Шесть"],
+    correctAnswer: 1,
   },
 ];
 
@@ -20,9 +20,16 @@ function startQuiz() {
   let correctAnswers = 0;
 
   for (const item of quiz) {
-    const answer = prompt(`${item.question}\n${item.options.join("\n")}`);
+    const answer = promptInteger(
+      `${item.question}\n${item.options.join("\n")}`,
+      1,
+      item.options.length,
+    );
+    if (answer === null) {
+      return;
+    }
 
-    if (Number(answer) === item.correctAnswer) {
+    if (answer === item.correctAnswer) {
       correctAnswers++;
     }
   }
