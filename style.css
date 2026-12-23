@@ -115,7 +115,7 @@ p {
 
 .about-games {
   padding-block: 94px 50px;
-  background-color: var(--color-dark);
+  background-color: var(--games-background, var(--color-dark));
   color: var(--color-white);
 }
 
@@ -356,7 +356,7 @@ p {
 
 .mini-games {
   padding-block: 48px 100px;
-  background-color: var(--color-dark);
+  background-color: var(--games-background, var(--color-dark));
   color: var(--color-white);
 }
 
