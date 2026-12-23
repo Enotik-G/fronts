@@ -1,3 +1,19 @@
+@font-face {
+  font-family: Montserrat;
+  src: url("fonts/montserrat-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+2000-206F, U+2116;
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url("fonts/montserrat-cyrillic-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+0400-045F;
+}
+
 :root {
   --color-dark: #202027;
   --color-white: #fff;
@@ -287,23 +303,25 @@ p {
       right -145px top -64px,
       left 38px top 98px,
       left 87px top 63px,
-      right 86px bottom 58px,
-      right 29px bottom 28px;
+      right 84px bottom 125px,
+      right 32px bottom 79px;
   }
 
   .hero__inner {
-    padding-block: 148px 128px;
+    padding-block: 147px 131px;
     text-align: center;
   }
 
-  .hero__title,
-  .about-games__title {
-    font-size: clamp(32px, 10.67vw, 40px);
-    line-height: 1.2;
+  .hero__title {
+    max-width: 262px;
+    margin-inline: auto;
+    font-size: 40px;
+    line-height: 49px;
   }
 
-  .hero__description,
-  .about-games__description {
+  .hero__description {
+    max-width: 296px;
+    margin-inline: auto;
     font-size: 16px;
     line-height: 1.25;
   }
@@ -485,59 +503,48 @@ p {
 }
 
 .game-marquee {
-  display: none;
+  --gap: 51px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  height: 90px;
+  padding-left: 20px;
+  background: #bcec30;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.game-marquee__items {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--gap);
+  padding-right: var(--gap);
+  animation: scroll-games 45s linear infinite;
+}
+
+.game-marquee__star {
+  width: 1.2em;
+  height: 1.2em;
+  background: url("images/star-ticker.svg") center / contain no-repeat;
+  color: transparent;
+}
+
+@keyframes scroll-games {
+  to { transform: translateX(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-marquee__items { animation: none; }
 }
 
 @media (max-width: 640px) {
-  .hero__inner {
-    min-height: 700px;
-    padding: 147px 0 163px;
-  }
-
-  .hero__title {
-    width: 262px;
-    margin-inline: auto;
-    font-size: 32px;
-    line-height: 1.2;
-  }
-
-  .hero__description {
-    max-width: 296px;
-    margin: 24px auto 0;
-  }
-
-  .hero__link {
-    margin-top: 36px;
-  }
-
-  .hero .game-marquee {
-    position: absolute;
-    right: 0;
-    bottom: 0;
-    left: 0;
-    display: flex;
-    height: 50px;
-    align-items: center;
-    overflow: hidden;
-    padding-inline: 16px;
-    background: rgb(188 236 48 / 82%);
-    backdrop-filter: blur(13px);
-    color: var(--color-dark);
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.4px;
-    text-transform: uppercase;
-    white-space: nowrap;
-  }
-
-  .game-marquee__items {
-    display: flex;
-    min-width: max-content;
-    align-items: center;
-    gap: 12px;
-  }
-
-  .game-marquee__star {
+  .game-marquee {
+    --gap: 27px;
+    height: 51px;
     font-size: 16px;
   }
 
