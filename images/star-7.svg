@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="35.1455" height="35.1455" viewBox="0 0 35.1455 35.1455" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_4" fill="white">
+<path d="M17.5728 0L22.319 12.8265L35.1455 17.5728L22.319 22.319L17.5728 35.1455L12.8265 22.319L0 17.5728L12.8265 12.8265L17.5728 0Z"/>
+</mask>
+<path id="Star 7" d="M17.5728 0L22.319 12.8265L35.1455 17.5728L22.319 22.319L17.5728 35.1455L12.8265 22.319L0 17.5728L12.8265 12.8265L17.5728 0Z" stroke-width="2" stroke="#BCEC30" mask="url(#stroke0_0_4)"/>
+</svg>
